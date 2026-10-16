@@ -1,8 +1,11 @@
 # macOS system files
 .DS_Store
 
-# Generated figures (recreated by running the notebooks)
-results/figures/
+# Figures: keep only SVGs in Git (TIFF/AI are large; AI goes to Zenodo)
+results/figures/**
+!results/figures/**/
+!results/figures/**/*.svg
+!results/figures/**/.gitkeep
 
 # Clustering results (not part of this release)
 results/clustering/
