@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+
+# Generated figures (recreated by running the notebooks)
+results/figures/
+
+# Clustering results (not part of this release)
+results/clustering/
+
+# Removed alanine mutants (not part of this release)
+Removed_Alanine_Mutants/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

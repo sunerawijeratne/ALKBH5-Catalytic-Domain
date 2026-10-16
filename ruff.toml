@@ -1,0 +1,22 @@
+# Settings for the Ruff linter.
+# Read automatically by the Ruff VS Code extension and by `ruff check .`
+# Docs: https://docs.astral.sh/ruff/
+
+target-version = "py39"   # the llps2_env environment runs Python 3.9
+line-length = 88
+
+[lint]
+# E4, E7, E9, F : Ruff's default error checks (syntax, undefined or
+#                 unused names, imports, ...)
+# D             : docstring checks (every public function documented,
+#                 summary line format, ...)
+select = ["E4", "E7", "E9", "F", "D"]
+
+[lint.pydocstyle]
+# Plain PEP 257 rules; compatible with Sphinx :param: / :return: fields
+convention = "pep257"
+
+[lint.per-file-ignores]
+# Notebook cells are not modules or functions: skip docstring rules and
+# allow imports below the first cell
+"*.ipynb" = ["D", "E402"]

@@ -1,0 +1,11 @@
+# GitHub reads this file and shows a "Cite this repository" button.
+# Edit the fields below for your project.
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "ALKBH5 Structured Domain Analysis"
+authors:
+  - family-names: "Lastname"
+    given-names: "Firstname"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 0.1.0
+date-released: 2026-01-01
