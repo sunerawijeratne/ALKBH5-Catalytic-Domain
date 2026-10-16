@@ -82,7 +82,7 @@ The notebooks in `pipeline/` show how `data/processed/` was generated.
 
 This code accompanies the following manuscript (in preparation):
 
-> Azin Mirzadeh‡, Sunera Wijeratne‡, Davit A. Potoyan, Vincenzo Venditti. *Substrate binding remodels intermolecular interaction dynamics to maintain liquid-like ALKBH5 condensates.*
+> Azin Mirzazadeh‡, Sunera Wijeratne‡, Davit A. Potoyan, Vincenzo Venditti. *Substrate binding remodels intermolecular interaction dynamics to maintain liquid-like ALKBH5 condensates.*
 >
 > ‡ Equal contribution
 
