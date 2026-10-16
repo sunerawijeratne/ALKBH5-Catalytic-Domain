@@ -1,11 +1,32 @@
 # GitHub reads this file and shows a "Cite this repository" button.
-# Edit the fields below for your project.
+# Top-level "authors" = authors of the code; "preferred-citation" = the article.
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below."
+message: "This analysis code was written by Sunera Wijeratne. If you use it, please cite the article below."
 title: "ALKBH5 Structured Domain Analysis"
+type: software
 authors:
-  - family-names: "Lastname"
-    given-names: "Firstname"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Wijeratne"
+    given-names: "Sunera"
+    orcid: "https://orcid.org/0009-0004-6318-9645"
+    affiliation: "Department of Chemistry, Iowa State University"
 version: 0.1.0
 date-released: 2026-01-01
+preferred-citation:
+  type: article
+  title: "Substrate binding remodels intermolecular interaction dynamics to maintain liquid-like ALKBH5 condensates"
+  authors:
+    - family-names: "Mirzadeh"  # co-first
+      given-names: "Azin"
+      affiliation: "Roy J. Carver Department of Biochemistry, Biophysics and Molecular Biology, Iowa State University"
+    - family-names: "Wijeratne"  # co-first
+      given-names: "Sunera"
+      orcid: "https://orcid.org/0009-0004-6318-9645"
+      affiliation: "Department of Chemistry, Iowa State University"
+    - family-names: "Potoyan"
+      given-names: "Davit A."
+      affiliation: "Roy J. Carver Department of Biochemistry, Biophysics and Molecular Biology; Department of Chemistry, Iowa State University"
+    - family-names: "Venditti"
+      given-names: "Vincenzo"
+      affiliation: "Roy J. Carver Department of Biochemistry, Biophysics and Molecular Biology; Department of Chemistry, Iowa State University"
+  status: in-preparation
+  notes: "Azin Mirzadeh and Sunera Wijeratne contributed equally (co-first authors)."
