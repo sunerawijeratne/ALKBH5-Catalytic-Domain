@@ -6,7 +6,7 @@ Two analyses use these functions:
   bead (residue) of one chain touches each bead of another chain,
   averaged over frames. Protein-protein (:func:`compute_protein_contact_map`)
   and whole-unit (:func:`compute_unit_contact_map`) versions.
-  
+
 * **Contact dynamics** (``pipeline/contact_dynamics.ipynb``): for each
   pair of chains, a True/False series of whether they touch in each
   frame (:func:`compute_contact_timeseries`,
@@ -51,14 +51,34 @@ from tqdm import tqdm
 #: * Ligand: ``AkG`` (α-ketoglutarate bead) -- source to be confirmed.
 BEAD_SIGMAS = {
     # Protein
-    "R": 6.56, "D": 5.58, "N": 5.68, "E": 5.92, "K": 6.36,
-    "H": 6.08, "Q": 6.02, "S": 5.18, "C": 5.48, "G": 4.50,
-    "T": 5.62, "A": 5.04, "M": 6.18, "Y": 6.46, "V": 5.86,
-    "W": 6.78, "L": 6.18, "I": 6.18, "P": 5.56, "F": 6.36,
+    "R": 6.56,
+    "D": 5.58,
+    "N": 5.68,
+    "E": 5.92,
+    "K": 6.36,
+    "H": 6.08,
+    "Q": 6.02,
+    "S": 5.18,
+    "C": 5.48,
+    "G": 4.50,
+    "T": 5.62,
+    "A": 5.04,
+    "M": 6.18,
+    "Y": 6.46,
+    "V": 5.86,
+    "W": 6.78,
+    "L": 6.18,
+    "I": 6.18,
+    "P": 5.56,
+    "F": 6.36,
     # Nucleic
-    "NC": 8.22, "NG": 8.51, "NT": 8.00, "NA": 8.44, "NU": 8.17,
+    "NC": 8.22,
+    "NG": 8.51,
+    "NT": 8.00,
+    "NA": 8.44,
+    "NU": 8.17,
     # Ligand
-    "AkG": 6.37
+    "AkG": 6.37,
 }
 
 
@@ -78,8 +98,7 @@ def get_sequence_sigmas(atomgroup: mda.AtomGroup) -> np.ndarray:
     for name in atomgroup.names:
         bead = name.lstrip("_")
         if bead not in BEAD_SIGMAS:
-            raise ValueError(f"❌ Unknown bead type '{bead}' — "
-                             f"add to BEAD_SIGMAS")
+            raise ValueError(f"❌ Unknown bead type '{bead}' — " f"add to BEAD_SIGMAS")
         sigmas.append(BEAD_SIGMAS[bead])
     return np.array(sigmas)
 
@@ -124,13 +143,13 @@ def cache_chain_indices(
     :return: Mapping chain index → array of its bead indices.
     :rtype: Dict[int, np.ndarray]
     """
-    return {idx: all_atomgroups[idx].indices.copy()
-            for idx in chain_indices}
+    return {idx: all_atomgroups[idx].indices.copy() for idx in chain_indices}
 
 
 # ══════════════════════════════════════════════════════════════════════
 # Contact dynamics — per-pair contact time series
 # ══════════════════════════════════════════════════════════════════════
+
 
 def compute_contact_timeseries(
     universe: mda.Universe,
@@ -183,18 +202,20 @@ def compute_contact_timeseries(
 
     contact_timeseries = {}
 
-    for frame_count, ts in enumerate(tqdm(
+    for frame_count, ts in enumerate(
+        tqdm(
             universe.trajectory[frame_slice],
             desc="Contact timeseries",
             total=n_frames,
-            disable=not show_progress)):
+            disable=not show_progress,
+        )
+    ):
 
         pos = universe.atoms.positions
         in_condensate = chain_membership[frame_count]
 
         # ── Condensate protein chains this frame ──────────
-        condensate_protein_idx = protein_indices[
-            in_condensate[protein_indices]]
+        condensate_protein_idx = protein_indices[in_condensate[protein_indices]]
 
         if len(condensate_protein_idx) < 2:
             continue
@@ -204,20 +225,16 @@ def compute_contact_timeseries(
 
             # First time this pair co-occurs in the condensate
             if (i, j) not in contact_timeseries:
-                contact_timeseries[(i, j)] = np.zeros(
-                    n_frames, dtype=bool)
+                contact_timeseries[(i, j)] = np.zeros(n_frames, dtype=bool)
 
             pos_i = pos[protein_cached_indices[i]]
             pos_j = pos[protein_cached_indices[j]]
 
             # PBC-corrected pairwise distances
-            distance_array(pos_i, pos_j,
-                           box=universe.dimensions,
-                           result=dist_matrix)
+            distance_array(pos_i, pos_j, box=universe.dimensions, result=dist_matrix)
 
             # Any bead pair within cutoff → chains in contact
-            contact_timeseries[(i, j)][frame_count] = np.any(
-                dist_matrix <= cutoff_mat)
+            contact_timeseries[(i, j)][frame_count] = np.any(dist_matrix <= cutoff_mat)
 
     return contact_timeseries
 
@@ -273,8 +290,12 @@ def setup_unit_contacts(
     :return: Dictionary described above.
     :rtype: dict
     """
-    setup = {"ligand_indices": None, "ligand_cached_indices": None,
-             "dna_indices": None, "dna_cached_indices": None}
+    setup = {
+        "ligand_indices": None,
+        "ligand_cached_indices": None,
+        "dna_indices": None,
+        "dna_cached_indices": None,
+    }
 
     if system == "apo" or system.startswith("apo_"):
         # ── Apo: unit = protein only ──────────────────────
@@ -294,8 +315,10 @@ def setup_unit_contacts(
         return setup
 
     if system not in ("holo", "holo_wDNA"):
-        raise ValueError(f"❌ Unknown system '{system}' — unit setup "
-                         f"is defined for apo*, holo and holo_wDNA")
+        raise ValueError(
+            f"❌ Unknown system '{system}' — unit setup "
+            f"is defined for apo*, holo and holo_wDNA"
+        )
 
     # ── Holo / Holo_wDNA: unit includes ligand (+ DNA) ────
 
@@ -303,74 +326,70 @@ def setup_unit_contacts(
     ligand_indices = np.where(all_mol_types == "ligand")[0]
     ligand_length = registry["ligand_pop0"]["lengths"][0]
     setup["ligand_indices"] = ligand_indices
-    setup["ligand_cached_indices"] = cache_chain_indices(all_atomgroups,
-                                                         ligand_indices)
+    setup["ligand_cached_indices"] = cache_chain_indices(all_atomgroups, ligand_indices)
 
     if system == "holo_wDNA":
         # DNA chain indices
         dna_indices = np.where(all_mol_types == "dna")[0]
         dna_length = registry["dna_pop0"]["lengths"][0]
         setup["dna_indices"] = dna_indices
-        setup["dna_cached_indices"] = cache_chain_indices(all_atomgroups,
-                                                          dna_indices)
+        setup["dna_cached_indices"] = cache_chain_indices(all_atomgroups, dna_indices)
 
     # ── Cutoff blocks from one sample chain of each type ──
     sample_prot_ag = all_atomgroups[protein_indices[0]]
     sample_lig_ag = all_atomgroups[ligand_indices[0]]
 
     cutoff_prot_prot = compute_cutoff_matrix(
-        sample_prot_ag, sample_prot_ag)   # (228×228)
-    cutoff_lig_prot = compute_cutoff_matrix(
-        sample_lig_ag, sample_prot_ag)    # (1×228)
-    cutoff_lig_lig = compute_cutoff_matrix(
-        sample_lig_ag, sample_lig_ag)     # (1×1)
+        sample_prot_ag, sample_prot_ag
+    )  # (228×228)
+    cutoff_lig_prot = compute_cutoff_matrix(sample_lig_ag, sample_prot_ag)  # (1×228)
+    cutoff_lig_lig = compute_cutoff_matrix(sample_lig_ag, sample_lig_ag)  # (1×1)
 
     if system == "holo_wDNA":
         sample_dna_ag = all_atomgroups[dna_indices[0]]
         cutoff_dna_prot = compute_cutoff_matrix(
-            sample_dna_ag, sample_prot_ag)  # (5×228)
-        cutoff_dna_lig = compute_cutoff_matrix(
-            sample_dna_ag, sample_lig_ag)   # (5×1)
-        cutoff_dna_dna = compute_cutoff_matrix(
-            sample_dna_ag, sample_dna_ag)   # (5×5)
+            sample_dna_ag, sample_prot_ag
+        )  # (5×228)
+        cutoff_dna_lig = compute_cutoff_matrix(sample_dna_ag, sample_lig_ag)  # (5×1)
+        cutoff_dna_dna = compute_cutoff_matrix(sample_dna_ag, sample_dna_ag)  # (5×5)
 
     # ── Full unit-unit cutoff matrix ──────────────────────
     # Bead order within unit: [protein | ligand | DNA]
     # This order must match the position concatenation in
     # compute_unit_timeseries
     if system == "holo":
-        np_ = protein_length   # 228
-        nl = ligand_length     # 1
-        n_unit = np_ + nl      # 229
+        np_ = protein_length  # 228
+        nl = ligand_length  # 1
+        n_unit = np_ + nl  # 229
         unit_cutoff = np.zeros((n_unit, n_unit))
 
-        unit_cutoff[:np_, :np_] = cutoff_prot_prot   # protein-protein
-        unit_cutoff[np_:, :np_] = cutoff_lig_prot    # ligand-protein
+        unit_cutoff[:np_, :np_] = cutoff_prot_prot  # protein-protein
+        unit_cutoff[np_:, :np_] = cutoff_lig_prot  # ligand-protein
         unit_cutoff[:np_, np_:] = cutoff_lig_prot.T  # protein-ligand
-        unit_cutoff[np_:, np_:] = cutoff_lig_lig     # ligand-ligand
+        unit_cutoff[np_:, np_:] = cutoff_lig_lig  # ligand-ligand
 
-    else:   # holo_wDNA
-        np_ = protein_length   # 228
-        nl = ligand_length     # 1
-        nd = dna_length        # 5
+    else:  # holo_wDNA
+        np_ = protein_length  # 228
+        nl = ligand_length  # 1
+        nd = dna_length  # 5
         n_unit = np_ + nl + nd  # 234
         unit_cutoff = np.zeros((n_unit, n_unit))
 
         # protein-protein
         unit_cutoff[:np_, :np_] = cutoff_prot_prot
         # ligand-protein / protein-ligand
-        unit_cutoff[np_:np_+nl, :np_] = cutoff_lig_prot
-        unit_cutoff[:np_, np_:np_+nl] = cutoff_lig_prot.T
+        unit_cutoff[np_ : np_ + nl, :np_] = cutoff_lig_prot
+        unit_cutoff[:np_, np_ : np_ + nl] = cutoff_lig_prot.T
         # ligand-ligand
-        unit_cutoff[np_:np_+nl, np_:np_+nl] = cutoff_lig_lig
+        unit_cutoff[np_ : np_ + nl, np_ : np_ + nl] = cutoff_lig_lig
         # dna-protein / protein-dna
-        unit_cutoff[np_+nl:, :np_] = cutoff_dna_prot
-        unit_cutoff[:np_, np_+nl:] = cutoff_dna_prot.T
+        unit_cutoff[np_ + nl :, :np_] = cutoff_dna_prot
+        unit_cutoff[:np_, np_ + nl :] = cutoff_dna_prot.T
         # dna-ligand / ligand-dna
-        unit_cutoff[np_+nl:, np_:np_+nl] = cutoff_dna_lig
-        unit_cutoff[np_:np_+nl, np_+nl:] = cutoff_dna_lig.T
+        unit_cutoff[np_ + nl :, np_ : np_ + nl] = cutoff_dna_lig
+        unit_cutoff[np_ : np_ + nl, np_ + nl :] = cutoff_dna_lig.T
         # dna-dna
-        unit_cutoff[np_+nl:, np_+nl:] = cutoff_dna_dna
+        unit_cutoff[np_ + nl :, np_ + nl :] = cutoff_dna_dna
 
     setup["n_unit"] = n_unit
     setup["unit_cutoff"] = unit_cutoff
@@ -384,9 +403,11 @@ def setup_unit_contacts(
         print(f"  Total per unit   : {n_unit} beads")
         print()
         print(f"Unit cutoff matrix : {unit_cutoff.shape}")
-        print(f"Cutoff range       : "
-              f"{unit_cutoff[unit_cutoff > 0].min():.2f} – "
-              f"{unit_cutoff.max():.2f} Å")
+        print(
+            f"Cutoff range       : "
+            f"{unit_cutoff[unit_cutoff > 0].min():.2f} – "
+            f"{unit_cutoff.max():.2f} Å"
+        )
         print()
         print("✅ Setup complete")
 
@@ -458,19 +479,21 @@ def compute_unit_timeseries(
 
     unit_timeseries = {}
 
-    for frame_count, ts in enumerate(tqdm(
+    for frame_count, ts in enumerate(
+        tqdm(
             universe.trajectory[frame_slice],
             desc="Unit timeseries",
             total=n_frames,
-            disable=not show_progress)):
+            disable=not show_progress,
+        )
+    ):
 
         pos = universe.atoms.positions
         in_condensate = chain_membership[frame_count]
 
         # ── Condensate protein chains this frame ──────────
         # Unit membership is determined by the protein chain
-        condensate_protein_idx = protein_indices[
-            in_condensate[protein_indices]]
+        condensate_protein_idx = protein_indices[in_condensate[protein_indices]]
 
         if len(condensate_protein_idx) < 2:
             continue
@@ -490,33 +513,32 @@ def compute_unit_timeseries(
             # Must match the unit_cutoff block structure
             pos_i = pos[protein_cached_indices[p_i]]
             if system in ["holo", "holo_wDNA"]:
-                pos_i = np.concatenate([
-                    pos_i,
-                    pos[ligand_cached_indices[ligand_indices[k_i]]]])
+                pos_i = np.concatenate(
+                    [pos_i, pos[ligand_cached_indices[ligand_indices[k_i]]]]
+                )
             if system == "holo_wDNA":
-                pos_i = np.concatenate([
-                    pos_i,
-                    pos[dna_cached_indices[dna_indices[k_i]]]])
+                pos_i = np.concatenate(
+                    [pos_i, pos[dna_cached_indices[dna_indices[k_i]]]]
+                )
 
             # ── Unit j bead positions ─────────────────────
             pos_j = pos[protein_cached_indices[p_j]]
             if system in ["holo", "holo_wDNA"]:
-                pos_j = np.concatenate([
-                    pos_j,
-                    pos[ligand_cached_indices[ligand_indices[k_j]]]])
+                pos_j = np.concatenate(
+                    [pos_j, pos[ligand_cached_indices[ligand_indices[k_j]]]]
+                )
             if system == "holo_wDNA":
-                pos_j = np.concatenate([
-                    pos_j,
-                    pos[dna_cached_indices[dna_indices[k_j]]]])
+                pos_j = np.concatenate(
+                    [pos_j, pos[dna_cached_indices[dna_indices[k_j]]]]
+                )
 
             # PBC-corrected distance matrix (n_unit × n_unit)
-            distance_array(pos_i, pos_j,
-                           box=universe.dimensions,
-                           result=dist_matrix_unit)
+            distance_array(
+                pos_i, pos_j, box=universe.dimensions, result=dist_matrix_unit
+            )
 
             # Any bead pair within cutoff → units in contact
-            unit_timeseries[pair][frame_count] = np.any(
-                dist_matrix_unit <= unit_cutoff)
+            unit_timeseries[pair][frame_count] = np.any(dist_matrix_unit <= unit_cutoff)
 
     return unit_timeseries
 
@@ -524,6 +546,7 @@ def compute_unit_timeseries(
 # ══════════════════════════════════════════════════════════════════════
 # Contact maps — time-averaged bead-bead contact frequencies
 # ══════════════════════════════════════════════════════════════════════
+
 
 def compute_protein_contact_map(
     universe: mda.Universe,
@@ -575,20 +598,21 @@ def compute_protein_contact_map(
 
     contact_map_raw = np.zeros(cutoff_mat.shape, dtype=np.float64)
     dist_matrix = np.empty(cutoff_mat.shape, dtype=np.float64)
-    n_frames_counted = 0      # frames with at least one pair
-    total_pair_frames = 0     # diagnostic only
+    n_frames_counted = 0  # frames with at least one pair
+    total_pair_frames = 0  # diagnostic only
 
-    for frame_count, ts in enumerate(tqdm(
+    for frame_count, ts in enumerate(
+        tqdm(
             universe.trajectory[frame_slice],
             desc="Contact map",
             total=n_frames,
-            disable=not show_progress)):
+            disable=not show_progress,
+        )
+    ):
 
         # ── Step 1 — condensate protein chains this frame ─
         in_condensate = chain_membership[frame_count]
-        condensate_protein_idx = protein_indices[
-            in_condensate[protein_indices]
-        ]
+        condensate_protein_idx = protein_indices[in_condensate[protein_indices]]
 
         # ── Step 2 — all unique inter-chain pairs ─────────
         pair_list = list(combinations(condensate_protein_idx, 2))
@@ -606,21 +630,19 @@ def compute_protein_contact_map(
             pos_i = pos[protein_cached_indices[i]]
             pos_j = pos[protein_cached_indices[j]]
 
-            distance_array(pos_i, pos_j,
-                           box=universe.dimensions,
-                           result=dist_matrix)
+            distance_array(pos_i, pos_j, box=universe.dimensions, result=dist_matrix)
 
             # Binarize and accumulate
-            contact_map_raw += (dist_matrix <= cutoff_mat)
+            contact_map_raw += dist_matrix <= cutoff_mat
 
     if n_frames_counted == 0:
-        raise RuntimeError("❌ No frames processed — "
-                           "check chain_membership and protein_mask")
+        raise RuntimeError(
+            "❌ No frames processed — " "check chain_membership and protein_mask"
+        )
 
     # ── Normalize by frames, then symmetrize ──────────────
     contact_map_normalized = contact_map_raw / n_frames_counted
-    contact_map_normalized = (contact_map_normalized +
-                              contact_map_normalized.T) / 2
+    contact_map_normalized = (contact_map_normalized + contact_map_normalized.T) / 2
 
     return {
         "contact_map_raw": contact_map_raw,
@@ -672,14 +694,12 @@ def build_unit_layout(
     # ── Indices of each molecule type in all_atomgroups ───
     # Preserves trajectory order within each type
     type_indices = {
-        mol_type: np.where(all_mol_types == mol_type)[0]
-        for mol_type in unit_mol_types
+        mol_type: np.where(all_mol_types == mol_type)[0] for mol_type in unit_mol_types
     }
 
     # ── Unit length = sum of all chain lengths in one unit ─
     unit_length = sum(
-        registry[f"{mol_type}_pop0"]["lengths"][0]
-        for mol_type in unit_mol_types
+        registry[f"{mol_type}_pop0"]["lengths"][0] for mol_type in unit_mol_types
     )
 
     # ── Block slices — where each mol type sits in the unit ─
@@ -696,31 +716,27 @@ def build_unit_layout(
 
     # ── Cache atom indices per molecule type ──────────────
     cached_indices = {
-        mol_type: cache_chain_indices(all_atomgroups,
-                                      type_indices[mol_type])
+        mol_type: cache_chain_indices(all_atomgroups, type_indices[mol_type])
         for mol_type in unit_mol_types
     }
 
     # ── Unit-wise cutoff matrix ───────────────────────────
     # Representative unit: one chain of each type, in unit order
     sample_unit_ags = [
-        all_atomgroups[type_indices[mol_type][0]]
-        for mol_type in unit_mol_types
+        all_atomgroups[type_indices[mol_type][0]] for mol_type in unit_mol_types
     ]
-    sample_sigmas = np.concatenate([
-        get_sequence_sigmas(ag) for ag in sample_unit_ags
-    ])
-    unit_cutoff_mat = 1.2 * (
-        sample_sigmas[:, None] + sample_sigmas[None, :]
-    ) / 2
+    sample_sigmas = np.concatenate([get_sequence_sigmas(ag) for ag in sample_unit_ags])
+    unit_cutoff_mat = 1.2 * (sample_sigmas[:, None] + sample_sigmas[None, :]) / 2
 
     if verbose:
         print(f"Unit composition    : {unit_mol_types}")
         print(f"Unit length         : {unit_length} beads")
         print(f"N complexes         : {n_complexes}")
         print(f"Unit map shape      : ({unit_length}, {unit_length})")
-        print(f"Unit cutoff range   : {unit_cutoff_mat.min():.2f} – "
-              f"{unit_cutoff_mat.max():.2f} Å")
+        print(
+            f"Unit cutoff range   : {unit_cutoff_mat.min():.2f} – "
+            f"{unit_cutoff_mat.max():.2f} Å"
+        )
         print()
         print("Block slices:")
         for mol_type, sl in block_slices.items():
@@ -786,27 +802,27 @@ def compute_unit_contact_map(
     unit_cutoff_mat = unit_layout["unit_cutoff_mat"]
 
     unit_map_raw = np.zeros((unit_length, unit_length), dtype=np.float64)
-    unit_dist_matrix = np.empty((unit_length, unit_length),
-                                dtype=np.float64)
+    unit_dist_matrix = np.empty((unit_length, unit_length), dtype=np.float64)
     n_unit_frames = 0
-    total_unit_pairs = 0    # pair-frame observations, for per-pair map
+    total_unit_pairs = 0  # pair-frame observations, for per-pair map
 
     # complex k = type_indices[mol_type][k] for each mol_type
     complex_indices = np.arange(unit_layout["n_complexes"])
 
-    for frame_count, ts in enumerate(tqdm(
+    for frame_count, ts in enumerate(
+        tqdm(
             universe.trajectory[frame_slice],
             desc="Unit contact map",
             total=n_frames,
-            disable=not show_progress)):
+            disable=not show_progress,
+        )
+    ):
 
         pos = universe.atoms.positions
 
         # ── Step 1 — condensate units this frame ──────────
         # A unit is in the condensate if its protein chain is
-        protein_in_condensate = chain_membership[frame_count][
-            type_indices["protein"]
-        ]
+        protein_in_condensate = chain_membership[frame_count][type_indices["protein"]]
         condensate_complex_idx = complex_indices[protein_in_condensate]
 
         # ── Step 2 — all unique inter-unit pairs ──────────
@@ -822,36 +838,39 @@ def compute_unit_contact_map(
         for k, l in pair_list:  # noqa: E741
 
             # Bead positions of units k and l, in unit order
-            pos_k = np.concatenate([
-                pos[cached_indices[mol_type][type_indices[mol_type][k]]]
-                for mol_type in unit_mol_types
-            ])
-            pos_l = np.concatenate([
-                pos[cached_indices[mol_type][type_indices[mol_type][l]]]
-                for mol_type in unit_mol_types
-            ])
+            pos_k = np.concatenate(
+                [
+                    pos[cached_indices[mol_type][type_indices[mol_type][k]]]
+                    for mol_type in unit_mol_types
+                ]
+            )
+            pos_l = np.concatenate(
+                [
+                    pos[cached_indices[mol_type][type_indices[mol_type][l]]]
+                    for mol_type in unit_mol_types
+                ]
+            )
 
-            distance_array(pos_k, pos_l,
-                           box=universe.dimensions,
-                           result=unit_dist_matrix)
+            distance_array(
+                pos_k, pos_l, box=universe.dimensions, result=unit_dist_matrix
+            )
 
             # Binarize and accumulate
-            unit_map_raw += (unit_dist_matrix <= unit_cutoff_mat)
+            unit_map_raw += unit_dist_matrix <= unit_cutoff_mat
 
     if n_unit_frames == 0:
-        raise RuntimeError("❌ No frames processed — "
-                           "check chain_membership and type_indices")
+        raise RuntimeError(
+            "❌ No frames processed — " "check chain_membership and type_indices"
+        )
 
     # ── Normalize by n_frames → per_frame map ─────────────
     unit_map_per_frame = unit_map_raw / n_unit_frames
-    unit_map_per_frame = (unit_map_per_frame +
-                          unit_map_per_frame.T) / 2
+    unit_map_per_frame = (unit_map_per_frame + unit_map_per_frame.T) / 2
 
     # ── Normalize by mean pairs per frame → per_pair map ──
     mean_unit_pairs_per_frame = total_unit_pairs / n_unit_frames
     unit_map_per_pair = unit_map_per_frame / mean_unit_pairs_per_frame
-    unit_map_per_pair = (unit_map_per_pair +
-                         unit_map_per_pair.T) / 2
+    unit_map_per_pair = (unit_map_per_pair + unit_map_per_pair.T) / 2
 
     return {
         "unit_map_raw": unit_map_raw,
@@ -866,6 +885,7 @@ def compute_unit_contact_map(
 # ══════════════════════════════════════════════════════════════════════
 # Coarse-graining contact maps to domains
 # ══════════════════════════════════════════════════════════════════════
+
 
 def build_unit_region_bounds(
     unit_mol_types: List[str],
@@ -900,10 +920,9 @@ def build_unit_region_bounds(
     for mol_type in unit_mol_types:
         sl = block_slices[mol_type]
         if mol_type == "protein":
-            for (start, end, color, label) in domains:
+            for start, end, color, label in domains:
                 unit_region_bounds.append(
-                    (start + protein_offset,
-                     end + protein_offset)
+                    (start + protein_offset, end + protein_offset)
                 )
                 unit_domain_labels.append(label)
         elif mol_type == "dna":
@@ -915,8 +934,7 @@ def build_unit_region_bounds(
 
     if verbose:
         print(f"Unit region bounds ({len(unit_region_bounds)} domains):")
-        for i, ((s, e), lbl) in enumerate(
-                zip(unit_region_bounds, unit_domain_labels)):
+        for i, ((s, e), lbl) in enumerate(zip(unit_region_bounds, unit_domain_labels)):
             print(f"  {i:>2} : beads {s:>3} – {e:>3}  {lbl}")
 
     return unit_region_bounds, unit_domain_labels
@@ -959,8 +977,6 @@ def cg_contact_matrix(
             elif method == "sum":
                 coarse_matrix[i, j] = np.sum(block)
             else:
-                raise ValueError(
-                    f"❌ Unknown method '{method}' — use 'mean' or 'sum'."
-                )
+                raise ValueError(f"❌ Unknown method '{method}' — use 'mean' or 'sum'.")
 
     return coarse_matrix
