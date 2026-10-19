@@ -11,17 +11,16 @@ from pathlib import Path
 import numpy as np
 
 
-def load_unit_contact_maps(base_path: Path,
-                           system: str,
-                           temp: int,
-                           which_map: str = "contact_map_per_pair") -> dict:
+def load_unit_contact_maps(
+    base_path: Path, system: str, temp: int, which_map: str = "contact_map_per_pair"
+) -> dict:
     """
     Load all replicate unit contact maps for one system at one
     temperature.
 
     param base_path: File path to contact map .pkl file
     type base_path: Path
-    param system: Name of the system 
+    param system: Name of the system
     type system: str
     param temp: Temperature of the system
     type temp: int
@@ -44,7 +43,8 @@ def load_unit_contact_maps(base_path: Path,
     # Output error if files are missing
     if len(files) == 0:
         raise FileNotFoundError(
-            f"❌ No files found matching: {pattern}\n   in: {base_path}")
+            f"❌ No files found matching: {pattern}\n   in: {base_path}"
+        )
 
     # Initialize dict for storing and access
     contact_maps = {}
@@ -67,16 +67,17 @@ def load_unit_contact_maps(base_path: Path,
             "unit_region_bounds": data["unit_region_bounds"],
             "unit_domain_labels": data["unit_domain_labels"],
         }
-        print(f"✅ {system} {rep} T{temp} — shape {data[which_map].shape}  "
-              f"mean pairs/frame {data['mean_unit_pairs_per_frame']:.1f}")
+        print(
+            f"✅ {system} {rep} T{temp} — shape {data[which_map].shape}  "
+            f"mean pairs/frame {data['mean_unit_pairs_per_frame']:.1f}"
+        )
 
     return contact_maps
 
 
-def load_all_unit_maps(base_path: Path,
-                       temps: list,
-                       systems: list,
-                       which_map: str = "contact_map_per_pair") -> dict:
+def load_all_unit_maps(
+    base_path: Path, temps: list, systems: list, which_map: str = "contact_map_per_pair"
+) -> dict:
     """
     Load unit contact maps across all temperatures and systems.
     Unit maps expected under base_path / f"{temp}" / "Contact_Maps".
@@ -92,7 +93,7 @@ def load_all_unit_maps(base_path: Path,
     type systems: list
     param which_map: Type of contact map to load
     type which_map: str
-    
+
     return all_unit_maps: Master dict of all systems, replicates and temps
     rtype all_unit_maps: dict
     """
@@ -108,7 +109,8 @@ def load_all_unit_maps(base_path: Path,
         for system in systems:
             try:
                 all_unit_maps[temp][system] = load_unit_contact_maps(
-                    base_path=target_path, system=system, temp=temp, which_map=which_map)
+                    base_path=target_path, system=system, temp=temp, which_map=which_map
+                )
             except FileNotFoundError:
                 print(f"⚠️  Skipping {system} at T{temp} — no files found")
         print()
@@ -116,9 +118,7 @@ def load_all_unit_maps(base_path: Path,
     return all_unit_maps
 
 
-def build_mean_unit_maps(all_unit_maps: dict,
-                         temps: list,
-                         systems: list) -> dict:
+def build_mean_unit_maps(all_unit_maps: dict, temps: list, systems: list) -> dict:
     """
     Stack and average replicate contact maps for each system at
     each temperature. Asserts unit_domain_labels/unit_region_bounds
@@ -136,8 +136,8 @@ def build_mean_unit_maps(all_unit_maps: dict,
     type temps: list
     param systems: List of system names
     type systems: list
-    
-    return mean_unit_maps: Master dict of replicate averaged contact maps 
+
+    return mean_unit_maps: Master dict of replicate averaged contact maps
     per system and temp
     rtype mean_unit_maps: dict
     """
@@ -149,7 +149,7 @@ def build_mean_unit_maps(all_unit_maps: dict,
             continue
         # Set temp level in master dict
         mean_unit_maps[temp] = {}
-        
+
         for system in systems:
             if system not in all_unit_maps[temp]:
                 continue
@@ -164,37 +164,38 @@ def build_mean_unit_maps(all_unit_maps: dict,
                 # Check for consistency of arrays before averaging
                 assert reps[rep]["unit_domain_labels"] == ref["unit_domain_labels"], (
                     f"unit_domain_labels differ between replicates for "
-                    f"{system} at T{temp} — refusing to average")
-                
+                    f"{system} at T{temp} — refusing to average"
+                )
+
             # Stack contact map arrays
             stack = np.stack([reps[rep]["contact_map"] for rep in rep_keys])
             # Populate master dict per system per temp
             mean_unit_maps[temp][system] = {
                 "mean": np.mean(stack, axis=0),
-                "std": np.std(stack, axis=0),
+                "std": np.std(stack, axis=0, ddof=1),
                 "unit_mol_types": ref["unit_mol_types"],
                 "block_slices": ref["block_slices"],
                 "unit_region_bounds": ref["unit_region_bounds"],
                 "unit_domain_labels": ref["unit_domain_labels"],
             }
-            print(f"✅ T{temp} / {system:<12} — shape {stack.shape}  n_reps {len(rep_keys)}")
+            print(
+                f"✅ T{temp} / {system:<12} — shape {stack.shape}  n_reps {len(rep_keys)}"
+            )
         print()
 
     return mean_unit_maps
 
 
-def validate_domain_coverage(mean_unit_maps: dict, 
-                             temps: list) -> bool:
-    
+def validate_domain_coverage(mean_unit_maps: dict, temps: list) -> bool:
     """
     Verify unit_region_bounds fully tiles each loaded system's contact map
-    
-    param mean_unit_maps: Master dict of replicate averaged contact maps 
+
+    param mean_unit_maps: Master dict of replicate averaged contact maps
     per system and temp
     type mean_unit_maps: dict
     param temps: List of temperatures probed
     type temps: list
-    
+
     return all_ok: Boolean condition to validate contact map dimensions with
     unit chain length
     rtype all_ok: bool
@@ -224,12 +225,11 @@ def validate_domain_coverage(mean_unit_maps: dict,
     return all_ok
 
 
-def log_transform_contact_map(contact_map: np.ndarray, 
-                              epsilon: float) -> np.ndarray:
+def log_transform_contact_map(contact_map: np.ndarray, epsilon: float) -> np.ndarray:
     """
     Log transform contact map
-    
-    log10(contact_map + epsilon). Epsilon avoids log(0); Set epsilon to 
+
+    log10(contact_map + epsilon). Epsilon avoids log(0); Set epsilon to
     a value well below data's actual minimum nonzero value.
 
     param contact_map: Contact map of system
@@ -245,19 +245,19 @@ def log_transform_contact_map(contact_map: np.ndarray,
     return np.log10(contact_map + epsilon)
 
 
-def compute_block_boundaries(unit_mol_types: list,
-                             block_slices: dict,
-                             n_total: int) -> list:
+def compute_block_boundaries(
+    unit_mol_types: list, block_slices: dict, n_total: int
+) -> list:
     """
     Positions where one molecule-type block ends and the next begins
-    
-    param unit_mol_types: 
+
+    param unit_mol_types:
     type unit_mol_types: list
-    param block_slices: 
+    param block_slices:
     type block_slices: dict
     param n_total:
     type n_total:
-    
+
     """
     # Initialize boundary position list
     boundary_positions = []
@@ -273,15 +273,15 @@ def compute_block_boundaries(unit_mol_types: list,
     return boundary_positions
 
 
-def compute_residue_ticks(block_slices: dict,
-                          residue_offset: int,
-                          tick_spacing: int = 20) -> tuple:
+def compute_residue_ticks(
+    block_slices: dict, residue_offset: int, tick_spacing: int = 20
+) -> tuple:
     """
     Tick positions/labels for the residue-level axis: DNA (one
     centered tick, if present), protein (fine numbered ticks
     every `tick_spacing` residues), ligand/AKG (one tick, if
-    present). 
-    
+    present).
+
     Array index -> residue number via `array_index + residue_offset`
 
     param block_slices: Dictionary of each chain type, start and stop indices
@@ -316,10 +316,9 @@ def compute_residue_ticks(block_slices: dict,
     return tick_positions, tick_labels
 
 
-def load_unit_maps_from_all_datasets(data_dir: Path,
-                                     temps: list,
-                                     systems: list,
-                                     which_map: str = "contact_map_per_pair") -> dict:
+def load_unit_maps_from_all_datasets(
+    data_dir: Path, temps: list, systems: list, which_map: str = "contact_map_per_pair"
+) -> dict:
     """Load unit contact maps from every dataset folder in ``data_dir``.
 
     Calls :func:`load_all_unit_maps` on each dataset folder (e.g.
@@ -342,8 +341,9 @@ def load_unit_maps_from_all_datasets(data_dir: Path,
         :func:`load_all_unit_maps`
     :rtype: dict
     """
-    dataset_dirs = sorted(p for p in Path(data_dir).iterdir()
-                          if p.is_dir() and not p.name.startswith("."))
+    dataset_dirs = sorted(
+        p for p in Path(data_dir).iterdir() if p.is_dir() and not p.name.startswith(".")
+    )
     all_unit_maps = {temp: {} for temp in temps}
     # Remember where each system was found, to catch duplicates
     found_in = {}
@@ -356,9 +356,9 @@ def load_unit_maps_from_all_datasets(data_dir: Path,
                 if (temp, system) in found_in:
                     raise ValueError(
                         f"❌ {system} at T{temp} found in both "
-                        f"'{found_in[(temp, system)]}' and '{folder.name}'")
+                        f"'{found_in[(temp, system)]}' and '{folder.name}'"
+                    )
                 found_in[(temp, system)] = folder.name
                 all_unit_maps[temp][system] = reps
 
     return all_unit_maps
-
