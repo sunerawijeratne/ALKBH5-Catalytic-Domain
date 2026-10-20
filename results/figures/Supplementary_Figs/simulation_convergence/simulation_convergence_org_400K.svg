@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-10-13T13:32:53.932706</dc:date>
+    <dc:date>2026-10-20T09:50:51.939012</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -45,7 +45,7 @@ L 418.535897 353.428125
 L 418.535897 37.208125 
 L 256.023565 37.208125 
 z
-" clip-path="url(#p3b99ef76ca)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 256.023565 353.428125 
@@ -53,7 +53,7 @@ L 418.535897 353.428125
 L 418.535897 37.208125 
 L 256.023565 37.208125 
 z
-" clip-path="url(#p3b99ef76ca)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 256.023565 353.428125 
@@ -61,7 +61,7 @@ L 418.535897 353.428125
 L 418.535897 37.208125 
 L 256.023565 37.208125 
 z
-" clip-path="url(#p3b99ef76ca)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 93.511233 324.680852 
@@ -1970,7 +1970,7 @@ L 418.129616 57.331216
 L 418.292128 54.456489 
 L 418.454641 60.205943 
 L 418.454641 60.205943 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 93.511233 307.432489 
@@ -3879,7 +3879,7 @@ L 417.967104 54.456489
 L 418.129616 51.581761 
 L 418.454641 51.581761 
 L 418.454641 51.581761 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 93.511233 313.181943 
@@ -5846,18 +5846,18 @@ L 418.210872 51.581761
 L 418.373385 54.456489 
 L 418.454641 54.456489 
 L 418.454641 54.456489 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_4">
       <defs>
-       <path id="m15b712fd88" d="M 0 0 
+       <path id="m7272abfd8a" d="M 0 0 
 L 0 8 
 " style="stroke: #000000; stroke-width: 2"/>
       </defs>
       <g>
-       <use xlink:href="#m15b712fd88" x="93.511233" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="93.511233" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_1">
@@ -5894,7 +5894,7 @@ z
     <g id="xtick_2">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m15b712fd88" x="256.023565" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="256.023565" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_2">
@@ -5919,7 +5919,7 @@ z
     <g id="xtick_3">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m15b712fd88" x="418.535897" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="418.535897" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_3">
@@ -6273,12 +6273,12 @@ z
     <g id="ytick_1">
      <g id="line2d_7">
       <defs>
-       <path id="m062d5cacd1" d="M 0 0 
+       <path id="m80940e0a70" d="M 0 0 
 L -8 0 
 " style="stroke: #000000; stroke-width: 2"/>
       </defs>
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_5">
@@ -6291,7 +6291,7 @@ L -8 0
     <g id="ytick_2">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_6">
@@ -6305,7 +6305,7 @@ L -8 0
     <g id="ytick_3">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_7">
@@ -6340,7 +6340,7 @@ z
     <g id="ytick_4">
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_8">
@@ -6384,7 +6384,7 @@ z
     <g id="ytick_5">
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_9">
@@ -6437,7 +6437,7 @@ z
     <g id="ytick_6">
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m062d5cacd1" x="77.26" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="77.26" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
      <g id="text_10">
@@ -6450,8 +6450,8 @@ z
      </g>
     </g>
     <g id="text_11">
-     <!-- No. of chains (in largest cluster) -->
-     <g transform="translate(19.636875 312.250625) rotate(-90) scale(0.18 -0.18)">
+     <!-- No. of units (in largest cluster) -->
+     <g transform="translate(19.636875 307.465156) rotate(-90) scale(0.18 -0.18)">
       <defs>
        <path id="GillSans-4e" d="M 3950 4366 
 L 4544 4366 
@@ -6496,43 +6496,6 @@ L 469 2363
 L 56 2363 
 L 56 2875 
 L 469 2875 
-z
-" transform="scale(0.015625)"/>
-       <path id="GillSans-63" d="M 2559 672 
-L 2559 109 
-Q 2131 -50 1722 -50 
-Q 1047 -50 645 350 
-Q 244 750 244 1422 
-Q 244 2100 634 2515 
-Q 1025 2931 1663 2931 
-Q 1884 2931 2061 2889 
-Q 2238 2847 2497 2731 
-L 2497 2125 
-Q 2066 2400 1697 2400 
-Q 1313 2400 1066 2129 
-Q 819 1859 819 1441 
-Q 819 1000 1086 740 
-Q 1353 481 1806 481 
-Q 2134 481 2559 672 
-z
-" transform="scale(0.015625)"/>
-       <path id="GillSans-68" d="M 391 4366 
-L 959 4366 
-L 959 2497 
-Q 1316 2931 1844 2931 
-Q 2131 2931 2359 2787 
-Q 2588 2644 2698 2391 
-Q 2809 2138 2809 1638 
-L 2809 0 
-L 2241 0 
-L 2241 1778 
-Q 2241 2094 2086 2286 
-Q 1931 2478 1678 2478 
-Q 1491 2478 1325 2381 
-Q 1159 2284 959 2059 
-L 959 0 
-L 391 0 
-L 391 4366 
 z
 " transform="scale(0.015625)"/>
        <path id="GillSans-72" d="M 1013 2875 
@@ -6597,6 +6560,24 @@ Q 2131 -388 1868 -261
 Q 1606 -134 1191 -134 
 z
 " transform="scale(0.015625)"/>
+       <path id="GillSans-63" d="M 2559 672 
+L 2559 109 
+Q 2131 -50 1722 -50 
+Q 1047 -50 645 350 
+Q 244 750 244 1422 
+Q 244 2100 634 2515 
+Q 1025 2931 1663 2931 
+Q 1884 2931 2061 2889 
+Q 2238 2847 2497 2731 
+L 2497 2125 
+Q 2066 2400 1697 2400 
+Q 1313 2400 1066 2129 
+Q 819 1859 819 1441 
+Q 819 1000 1086 740 
+Q 1353 481 1806 481 
+Q 2134 481 2559 672 
+z
+" transform="scale(0.015625)"/>
       </defs>
       <use xlink:href="#GillSans-4e"/>
       <use xlink:href="#GillSans-6f" x="78.076172"/>
@@ -6605,50 +6586,49 @@ z
       <use xlink:href="#GillSans-6f" x="182.958984"/>
       <use xlink:href="#GillSans-66" x="238.134766"/>
       <use xlink:href="#GillSans-20" x="263.134766"/>
-      <use xlink:href="#GillSans-63" x="290.917969"/>
-      <use xlink:href="#GillSans-68" x="334.716797"/>
-      <use xlink:href="#GillSans-61" x="384.716797"/>
-      <use xlink:href="#GillSans-69" x="427.392578"/>
-      <use xlink:href="#GillSans-6e" x="449.316406"/>
-      <use xlink:href="#GillSans-73" x="499.316406"/>
-      <use xlink:href="#GillSans-20" x="537.792969"/>
-      <use xlink:href="#GillSans-28" x="565.576172"/>
-      <use xlink:href="#GillSans-69" x="597.900391"/>
-      <use xlink:href="#GillSans-6e" x="619.824219"/>
-      <use xlink:href="#GillSans-20" x="669.824219"/>
-      <use xlink:href="#GillSans-6c" x="697.607422"/>
-      <use xlink:href="#GillSans-61" x="719.53125"/>
-      <use xlink:href="#GillSans-72" x="762.207031"/>
-      <use xlink:href="#GillSans-67" x="801.806641"/>
-      <use xlink:href="#GillSans-65" x="844.482422"/>
-      <use xlink:href="#GillSans-73" x="892.382812"/>
-      <use xlink:href="#GillSans-74" x="930.859375"/>
-      <use xlink:href="#GillSans-20" x="964.160156"/>
-      <use xlink:href="#GillSans-63" x="991.943359"/>
-      <use xlink:href="#GillSans-6c" x="1035.742188"/>
-      <use xlink:href="#GillSans-75" x="1057.666016"/>
-      <use xlink:href="#GillSans-73" x="1107.666016"/>
-      <use xlink:href="#GillSans-74" x="1146.142578"/>
-      <use xlink:href="#GillSans-65" x="1179.443359"/>
-      <use xlink:href="#GillSans-72" x="1227.34375"/>
-      <use xlink:href="#GillSans-29" x="1266.943359"/>
+      <use xlink:href="#GillSans-75" x="290.917969"/>
+      <use xlink:href="#GillSans-6e" x="340.917969"/>
+      <use xlink:href="#GillSans-69" x="390.917969"/>
+      <use xlink:href="#GillSans-74" x="412.841797"/>
+      <use xlink:href="#GillSans-73" x="446.142578"/>
+      <use xlink:href="#GillSans-20" x="484.619141"/>
+      <use xlink:href="#GillSans-28" x="512.402344"/>
+      <use xlink:href="#GillSans-69" x="544.726562"/>
+      <use xlink:href="#GillSans-6e" x="566.650391"/>
+      <use xlink:href="#GillSans-20" x="616.650391"/>
+      <use xlink:href="#GillSans-6c" x="644.433594"/>
+      <use xlink:href="#GillSans-61" x="666.357422"/>
+      <use xlink:href="#GillSans-72" x="709.033203"/>
+      <use xlink:href="#GillSans-67" x="748.632812"/>
+      <use xlink:href="#GillSans-65" x="791.308594"/>
+      <use xlink:href="#GillSans-73" x="839.208984"/>
+      <use xlink:href="#GillSans-74" x="877.685547"/>
+      <use xlink:href="#GillSans-20" x="910.986328"/>
+      <use xlink:href="#GillSans-63" x="938.769531"/>
+      <use xlink:href="#GillSans-6c" x="982.568359"/>
+      <use xlink:href="#GillSans-75" x="1004.492188"/>
+      <use xlink:href="#GillSans-73" x="1054.492188"/>
+      <use xlink:href="#GillSans-74" x="1092.96875"/>
+      <use xlink:href="#GillSans-65" x="1126.269531"/>
+      <use xlink:href="#GillSans-72" x="1174.169922"/>
+      <use xlink:href="#GillSans-29" x="1213.769531"/>
      </g>
     </g>
    </g>
    <g id="line2d_13">
     <path d="M 77.26 59.961112 
 L 1359.002564 59.961112 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_14">
     <path d="M 77.26 59.961112 
 L 1359.002564 59.961112 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_15">
     <path d="M 77.26 59.961112 
 L 1359.002564 59.961112 
-" clip-path="url(#p3b99ef76ca)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#pf3e02f1d54)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="patch_6">
     <path d="M 77.26 353.428125 
@@ -6671,33 +6651,23 @@ L 434.78713 37.208125
 " style="fill: none; stroke: #000000; stroke-width: 2.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(272.274798 252.81267) scale(0.2 -0.2)">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(312.902881 224.065398) scale(0.2 -0.2)">
      <defs>
-      <path id="GillSans-41" d="M 1875 4391 
-L 2316 4391 
-L 4269 0 
-L 3628 0 
-L 3047 1294 
-L 1191 1294 
-L 641 0 
-L 0 0 
-L 1875 4391 
-z
-M 2791 1850 
-L 2088 3431 
-L 1434 1850 
-L 2791 1850 
-z
-" transform="scale(0.015625)"/>
-      <path id="GillSans-76" d="M 2163 2875 
-L 2778 2875 
-L 1509 -50 
-L 1319 -50 
-L 19 2875 
-L 641 2875 
-L 1416 1106 
-L 2163 2875 
+      <path id="GillSans-4d" d="M 3956 4366 
+L 4538 4366 
+L 4538 0 
+L 3909 0 
+L 3909 3397 
+L 2566 1709 
+L 2450 1709 
+L 1094 3397 
+L 1094 0 
+L 469 0 
+L 469 4366 
+L 1056 4366 
+L 2509 2572 
+L 3956 4366 
 z
 " transform="scale(0.015625)"/>
       <path id="GillSans-3a" d="M 672 709 
@@ -6721,6 +6691,18 @@ Q 347 2706 456 2818
 Q 566 2931 722 2931 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(264.149182 252.81267) scale(0.2 -0.2)">
+     <defs>
       <path id="GillSans-39" d="M 1197 -50 
 L 813 403 
 Q 1297 709 1659 1145 
@@ -6755,71 +6737,131 @@ L 313 3769
 L 313 4366 
 z
 " transform="scale(0.015625)"/>
+      <path id="GillSans-b1" d="M 1603 813 
+L 1603 2072 
+L 356 2072 
+L 356 2594 
+L 1603 2594 
+L 1603 3841 
+L 2134 3841 
+L 2134 2594 
+L 3381 2594 
+L 3381 2072 
+L 2134 2072 
+L 2134 813 
+L 1603 813 
+z
+M 3381 0 
+L 356 0 
+L 356 525 
+L 3381 525 
+L 3381 0 
+z
+" transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
-    </g>
-   </g>
-   <g id="text_13">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(272.274798 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
     </g>
    </g>
    <g id="text_14">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(272.274798 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(312.902881 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
     </g>
    </g>
    <g id="text_15">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(264.149182 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(312.902881 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(264.149182 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_18">
     <!-- Alkbh5 -->
     <g transform="translate(224.505128 22.208125) scale(0.22 -0.22)">
      <defs>
+      <path id="GillSans-41" d="M 1875 4391 
+L 2316 4391 
+L 4269 0 
+L 3628 0 
+L 3047 1294 
+L 1191 1294 
+L 641 0 
+L 0 0 
+L 1875 4391 
+z
+M 2791 1850 
+L 2088 3431 
+L 1434 1850 
+L 2791 1850 
+z
+" transform="scale(0.015625)"/>
       <path id="GillSans-6b" d="M 2272 2875 
 L 2950 2875 
 L 1722 1466 
@@ -6855,6 +6897,25 @@ Q 2400 1019 2400 1441
 Q 2400 1869 2176 2137 
 Q 1953 2406 1594 2406 
 Q 1275 2406 947 2125 
+z
+" transform="scale(0.015625)"/>
+      <path id="GillSans-68" d="M 391 4366 
+L 959 4366 
+L 959 2497 
+Q 1316 2931 1844 2931 
+Q 2131 2931 2359 2787 
+Q 2588 2644 2698 2391 
+Q 2809 2138 2809 1638 
+L 2809 0 
+L 2241 0 
+L 2241 1778 
+Q 2241 2094 2086 2286 
+Q 1931 2478 1678 2478 
+Q 1491 2478 1325 2381 
+Q 1159 2284 959 2059 
+L 959 0 
+L 391 0 
+L 391 4366 
 z
 " transform="scale(0.015625)"/>
       <path id="GillSans-35" d="M 647 4366 
@@ -6904,7 +6965,7 @@ L 875.66923 353.428125
 L 875.66923 37.208125 
 L 713.156898 37.208125 
 z
-" clip-path="url(#p9a8c29b123)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p191bad69e4)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 713.156898 353.428125 
@@ -6912,7 +6973,7 @@ L 875.66923 353.428125
 L 875.66923 37.208125 
 L 713.156898 37.208125 
 z
-" clip-path="url(#p9a8c29b123)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p191bad69e4)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 713.156898 353.428125 
@@ -6920,7 +6981,7 @@ L 875.66923 353.428125
 L 875.66923 37.208125 
 L 713.156898 37.208125 
 z
-" clip-path="url(#p9a8c29b123)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p191bad69e4)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_16">
     <path d="M 550.644567 321.806125 
@@ -8811,7 +8872,7 @@ L 875.019181 63.08067
 L 875.181693 60.205943 
 L 875.587974 60.205943 
 L 875.587974 60.205943 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_17">
     <path d="M 550.644567 318.931398 
@@ -10734,7 +10795,7 @@ L 875.425462 63.08067
 L 875.506718 63.08067 
 L 875.587974 60.205943 
 L 875.587974 60.205943 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_18">
     <path d="M 550.644567 316.05667 
@@ -12647,16 +12708,16 @@ L 875.425462 68.830125
 L 875.506718 68.830125 
 L 875.587974 65.955398 
 L 875.587974 65.955398 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_4">
      <g id="line2d_19">
       <g>
-       <use xlink:href="#m15b712fd88" x="550.644567" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="550.644567" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_16">
+     <g id="text_19">
       <!-- 0 -->
       <g transform="translate(546.144567 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-30"/>
@@ -12666,10 +12727,10 @@ L 875.587974 65.955398
     <g id="xtick_5">
      <g id="line2d_20">
       <g>
-       <use xlink:href="#m15b712fd88" x="713.156898" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="713.156898" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_17">
+     <g id="text_20">
       <!-- 1000 -->
       <g transform="translate(695.156898 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-31"/>
@@ -12682,10 +12743,10 @@ L 875.587974 65.955398
     <g id="xtick_6">
      <g id="line2d_21">
       <g>
-       <use xlink:href="#m15b712fd88" x="875.66923" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="875.66923" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_18">
+     <g id="text_21">
       <!-- 2000 -->
       <g transform="translate(857.66923 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-32"/>
@@ -12695,7 +12756,7 @@ L 875.587974 65.955398
       </g>
      </g>
     </g>
-    <g id="text_19">
+    <g id="text_22">
      <!-- Simulation Time (ns) -->
      <g transform="translate(637.932367 411.7675) scale(0.18 -0.18)">
       <use xlink:href="#GillSans-53"/>
@@ -12725,10 +12786,10 @@ L 875.587974 65.955398
     <g id="ytick_7">
      <g id="line2d_22">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_20">
+     <g id="text_23">
       <!-- 0 -->
       <g transform="translate(513.893333 345.194176) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-30"/>
@@ -12738,10 +12799,10 @@ L 875.587974 65.955398
     <g id="ytick_8">
      <g id="line2d_23">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_21">
+     <g id="text_24">
       <!-- 20 -->
       <g transform="translate(504.893333 287.699631) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-32"/>
@@ -12752,10 +12813,10 @@ L 875.587974 65.955398
     <g id="ytick_9">
      <g id="line2d_24">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_22">
+     <g id="text_25">
       <!-- 40 -->
       <g transform="translate(504.893333 230.205085) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-34"/>
@@ -12766,10 +12827,10 @@ L 875.587974 65.955398
     <g id="ytick_10">
      <g id="line2d_25">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_23">
+     <g id="text_26">
       <!-- 60 -->
       <g transform="translate(504.893333 172.71054) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-36"/>
@@ -12780,10 +12841,10 @@ L 875.587974 65.955398
     <g id="ytick_11">
      <g id="line2d_26">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_24">
+     <g id="text_27">
       <!-- 80 -->
       <g transform="translate(504.893333 115.215994) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-38"/>
@@ -12794,10 +12855,10 @@ L 875.587974 65.955398
     <g id="ytick_12">
      <g id="line2d_27">
       <g>
-       <use xlink:href="#m062d5cacd1" x="534.393333" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="534.393333" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_25">
+     <g id="text_28">
       <!-- 100 -->
       <g transform="translate(495.893333 57.721449) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-31"/>
@@ -12806,9 +12867,9 @@ L 875.587974 65.955398
       </g>
      </g>
     </g>
-    <g id="text_26">
-     <!-- No. of chains (in largest cluster) -->
-     <g transform="translate(476.770208 312.250625) rotate(-90) scale(0.18 -0.18)">
+    <g id="text_29">
+     <!-- No. of units (in largest cluster) -->
+     <g transform="translate(476.770208 307.465156) rotate(-90) scale(0.18 -0.18)">
       <use xlink:href="#GillSans-4e"/>
       <use xlink:href="#GillSans-6f" x="78.076172"/>
       <use xlink:href="#GillSans-2e" x="133.251953"/>
@@ -12816,50 +12877,49 @@ L 875.587974 65.955398
       <use xlink:href="#GillSans-6f" x="182.958984"/>
       <use xlink:href="#GillSans-66" x="238.134766"/>
       <use xlink:href="#GillSans-20" x="263.134766"/>
-      <use xlink:href="#GillSans-63" x="290.917969"/>
-      <use xlink:href="#GillSans-68" x="334.716797"/>
-      <use xlink:href="#GillSans-61" x="384.716797"/>
-      <use xlink:href="#GillSans-69" x="427.392578"/>
-      <use xlink:href="#GillSans-6e" x="449.316406"/>
-      <use xlink:href="#GillSans-73" x="499.316406"/>
-      <use xlink:href="#GillSans-20" x="537.792969"/>
-      <use xlink:href="#GillSans-28" x="565.576172"/>
-      <use xlink:href="#GillSans-69" x="597.900391"/>
-      <use xlink:href="#GillSans-6e" x="619.824219"/>
-      <use xlink:href="#GillSans-20" x="669.824219"/>
-      <use xlink:href="#GillSans-6c" x="697.607422"/>
-      <use xlink:href="#GillSans-61" x="719.53125"/>
-      <use xlink:href="#GillSans-72" x="762.207031"/>
-      <use xlink:href="#GillSans-67" x="801.806641"/>
-      <use xlink:href="#GillSans-65" x="844.482422"/>
-      <use xlink:href="#GillSans-73" x="892.382812"/>
-      <use xlink:href="#GillSans-74" x="930.859375"/>
-      <use xlink:href="#GillSans-20" x="964.160156"/>
-      <use xlink:href="#GillSans-63" x="991.943359"/>
-      <use xlink:href="#GillSans-6c" x="1035.742188"/>
-      <use xlink:href="#GillSans-75" x="1057.666016"/>
-      <use xlink:href="#GillSans-73" x="1107.666016"/>
-      <use xlink:href="#GillSans-74" x="1146.142578"/>
-      <use xlink:href="#GillSans-65" x="1179.443359"/>
-      <use xlink:href="#GillSans-72" x="1227.34375"/>
-      <use xlink:href="#GillSans-29" x="1266.943359"/>
+      <use xlink:href="#GillSans-75" x="290.917969"/>
+      <use xlink:href="#GillSans-6e" x="340.917969"/>
+      <use xlink:href="#GillSans-69" x="390.917969"/>
+      <use xlink:href="#GillSans-74" x="412.841797"/>
+      <use xlink:href="#GillSans-73" x="446.142578"/>
+      <use xlink:href="#GillSans-20" x="484.619141"/>
+      <use xlink:href="#GillSans-28" x="512.402344"/>
+      <use xlink:href="#GillSans-69" x="544.726562"/>
+      <use xlink:href="#GillSans-6e" x="566.650391"/>
+      <use xlink:href="#GillSans-20" x="616.650391"/>
+      <use xlink:href="#GillSans-6c" x="644.433594"/>
+      <use xlink:href="#GillSans-61" x="666.357422"/>
+      <use xlink:href="#GillSans-72" x="709.033203"/>
+      <use xlink:href="#GillSans-67" x="748.632812"/>
+      <use xlink:href="#GillSans-65" x="791.308594"/>
+      <use xlink:href="#GillSans-73" x="839.208984"/>
+      <use xlink:href="#GillSans-74" x="877.685547"/>
+      <use xlink:href="#GillSans-20" x="910.986328"/>
+      <use xlink:href="#GillSans-63" x="938.769531"/>
+      <use xlink:href="#GillSans-6c" x="982.568359"/>
+      <use xlink:href="#GillSans-75" x="1004.492188"/>
+      <use xlink:href="#GillSans-73" x="1054.492188"/>
+      <use xlink:href="#GillSans-74" x="1092.96875"/>
+      <use xlink:href="#GillSans-65" x="1126.269531"/>
+      <use xlink:href="#GillSans-72" x="1174.169922"/>
+      <use xlink:href="#GillSans-29" x="1213.769531"/>
      </g>
     </g>
    </g>
    <g id="line2d_28">
     <path d="M 534.393333 59.848519 
 L 1359.002564 59.848519 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_29">
     <path d="M 534.393333 59.848519 
 L 1359.002564 59.848519 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_30">
     <path d="M 534.393333 59.848519 
 L 1359.002564 59.848519 
-" clip-path="url(#p9a8c29b123)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p191bad69e4)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="patch_14">
     <path d="M 534.393333 353.428125 
@@ -12881,70 +12941,103 @@ L 891.920463 353.428125
 L 891.920463 37.208125 
 " style="fill: none; stroke: #000000; stroke-width: 2.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_27">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(729.408132 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
-    </g>
-   </g>
-   <g id="text_28">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(729.408132 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
-    </g>
-   </g>
-   <g id="text_29">
-    <!-- Avg: 97.1 chains -->
-    <g style="fill: #4b5868" transform="translate(729.408132 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-39" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-31" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
-    </g>
-   </g>
    <g id="text_30">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(770.036215 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(721.282515 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_32">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(770.036215 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(721.282515 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(770.036215 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <!--  97.1 ± 0.1 units -->
+    <g style="fill: #4b5868" transform="translate(721.282515 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-39" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-31" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-31" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_36">
     <!-- Alkbh5/$\alpha$KG -->
     <g transform="translate(655.846898 22.208125) scale(0.22 -0.22)">
      <defs>
@@ -13053,7 +13146,7 @@ L 1332.802564 353.428125
 L 1332.802564 37.208125 
 L 1170.290232 37.208125 
 z
-" clip-path="url(#pcdd49d9b96)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p2505e6d973)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
     <path d="M 1170.290232 353.428125 
@@ -13061,7 +13154,7 @@ L 1332.802564 353.428125
 L 1332.802564 37.208125 
 L 1170.290232 37.208125 
 z
-" clip-path="url(#pcdd49d9b96)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p2505e6d973)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
     <path d="M 1170.290232 353.428125 
@@ -13069,7 +13162,7 @@ L 1332.802564 353.428125
 L 1332.802564 37.208125 
 L 1170.290232 37.208125 
 z
-" clip-path="url(#pcdd49d9b96)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p2505e6d973)" style="fill: #a6e9ff; stroke: #a6e9ff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_31">
     <path d="M 1007.7779 324.680852 
@@ -15612,7 +15705,7 @@ L 1332.477539 120.575216
 L 1332.640051 114.825761 
 L 1332.721307 77.454307 
 L 1332.721307 77.454307 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke: #6b25da; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 1007.7779 313.181943 
@@ -18269,7 +18362,7 @@ L 1332.315027 86.078489
 L 1332.640051 86.078489 
 L 1332.721307 63.08067 
 L 1332.721307 63.08067 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke: #da6b25; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_33">
     <path d="M 1007.7779 324.680852 
@@ -20912,16 +21005,16 @@ L 1332.558795 94.70267
 L 1332.640051 103.326852 
 L 1332.721307 97.577398 
 L 1332.721307 97.577398 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke: #25da6b; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_7">
      <g id="line2d_34">
       <g>
-       <use xlink:href="#m15b712fd88" x="1007.7779" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="1007.7779" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_31">
+     <g id="text_37">
       <!-- 0 -->
       <g transform="translate(1003.2779 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-30"/>
@@ -20931,10 +21024,10 @@ L 1332.721307 97.577398
     <g id="xtick_8">
      <g id="line2d_35">
       <g>
-       <use xlink:href="#m15b712fd88" x="1170.290232" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="1170.290232" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_32">
+     <g id="text_38">
       <!-- 1000 -->
       <g transform="translate(1152.290232 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-31"/>
@@ -20947,10 +21040,10 @@ L 1332.721307 97.577398
     <g id="xtick_9">
      <g id="line2d_36">
       <g>
-       <use xlink:href="#m15b712fd88" x="1332.802564" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m7272abfd8a" x="1332.802564" y="353.428125" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_33">
+     <g id="text_39">
       <!-- 2000 -->
       <g transform="translate(1314.802564 377.2075) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-32"/>
@@ -20960,7 +21053,7 @@ L 1332.721307 97.577398
       </g>
      </g>
     </g>
-    <g id="text_34">
+    <g id="text_40">
      <!-- Simulation Time (ns) -->
      <g transform="translate(1095.0657 411.7675) scale(0.18 -0.18)">
       <use xlink:href="#GillSans-53"/>
@@ -20990,10 +21083,10 @@ L 1332.721307 97.577398
     <g id="ytick_13">
      <g id="line2d_37">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="339.054489" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_35">
+     <g id="text_41">
       <!-- 0 -->
       <g transform="translate(971.026667 345.194176) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-30"/>
@@ -21003,10 +21096,10 @@ L 1332.721307 97.577398
     <g id="ytick_14">
      <g id="line2d_38">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="281.559943" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_36">
+     <g id="text_42">
       <!-- 20 -->
       <g transform="translate(962.026667 287.699631) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-32"/>
@@ -21017,10 +21110,10 @@ L 1332.721307 97.577398
     <g id="ytick_15">
      <g id="line2d_39">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="224.065398" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_37">
+     <g id="text_43">
       <!-- 40 -->
       <g transform="translate(962.026667 230.205085) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-34"/>
@@ -21031,10 +21124,10 @@ L 1332.721307 97.577398
     <g id="ytick_16">
      <g id="line2d_40">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="166.570852" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_38">
+     <g id="text_44">
       <!-- 60 -->
       <g transform="translate(962.026667 172.71054) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-36"/>
@@ -21045,10 +21138,10 @@ L 1332.721307 97.577398
     <g id="ytick_17">
      <g id="line2d_41">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="109.076307" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_39">
+     <g id="text_45">
       <!-- 80 -->
       <g transform="translate(962.026667 115.215994) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-38"/>
@@ -21059,10 +21152,10 @@ L 1332.721307 97.577398
     <g id="ytick_18">
      <g id="line2d_42">
       <g>
-       <use xlink:href="#m062d5cacd1" x="991.526667" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
+       <use xlink:href="#m80940e0a70" x="991.526667" y="51.581761" style="stroke: #000000; stroke-width: 2"/>
       </g>
      </g>
-     <g id="text_40">
+     <g id="text_46">
       <!-- 100 -->
       <g transform="translate(953.026667 57.721449) scale(0.18 -0.18)">
        <use xlink:href="#GillSans-31"/>
@@ -21071,9 +21164,9 @@ L 1332.721307 97.577398
       </g>
      </g>
     </g>
-    <g id="text_41">
-     <!-- No. of chains (in largest cluster) -->
-     <g transform="translate(933.903542 312.250625) rotate(-90) scale(0.18 -0.18)">
+    <g id="text_47">
+     <!-- No. of units (in largest cluster) -->
+     <g transform="translate(933.903542 307.465156) rotate(-90) scale(0.18 -0.18)">
       <use xlink:href="#GillSans-4e"/>
       <use xlink:href="#GillSans-6f" x="78.076172"/>
       <use xlink:href="#GillSans-2e" x="133.251953"/>
@@ -21081,50 +21174,49 @@ L 1332.721307 97.577398
       <use xlink:href="#GillSans-6f" x="182.958984"/>
       <use xlink:href="#GillSans-66" x="238.134766"/>
       <use xlink:href="#GillSans-20" x="263.134766"/>
-      <use xlink:href="#GillSans-63" x="290.917969"/>
-      <use xlink:href="#GillSans-68" x="334.716797"/>
-      <use xlink:href="#GillSans-61" x="384.716797"/>
-      <use xlink:href="#GillSans-69" x="427.392578"/>
-      <use xlink:href="#GillSans-6e" x="449.316406"/>
-      <use xlink:href="#GillSans-73" x="499.316406"/>
-      <use xlink:href="#GillSans-20" x="537.792969"/>
-      <use xlink:href="#GillSans-28" x="565.576172"/>
-      <use xlink:href="#GillSans-69" x="597.900391"/>
-      <use xlink:href="#GillSans-6e" x="619.824219"/>
-      <use xlink:href="#GillSans-20" x="669.824219"/>
-      <use xlink:href="#GillSans-6c" x="697.607422"/>
-      <use xlink:href="#GillSans-61" x="719.53125"/>
-      <use xlink:href="#GillSans-72" x="762.207031"/>
-      <use xlink:href="#GillSans-67" x="801.806641"/>
-      <use xlink:href="#GillSans-65" x="844.482422"/>
-      <use xlink:href="#GillSans-73" x="892.382812"/>
-      <use xlink:href="#GillSans-74" x="930.859375"/>
-      <use xlink:href="#GillSans-20" x="964.160156"/>
-      <use xlink:href="#GillSans-63" x="991.943359"/>
-      <use xlink:href="#GillSans-6c" x="1035.742188"/>
-      <use xlink:href="#GillSans-75" x="1057.666016"/>
-      <use xlink:href="#GillSans-73" x="1107.666016"/>
-      <use xlink:href="#GillSans-74" x="1146.142578"/>
-      <use xlink:href="#GillSans-65" x="1179.443359"/>
-      <use xlink:href="#GillSans-72" x="1227.34375"/>
-      <use xlink:href="#GillSans-29" x="1266.943359"/>
+      <use xlink:href="#GillSans-75" x="290.917969"/>
+      <use xlink:href="#GillSans-6e" x="340.917969"/>
+      <use xlink:href="#GillSans-69" x="390.917969"/>
+      <use xlink:href="#GillSans-74" x="412.841797"/>
+      <use xlink:href="#GillSans-73" x="446.142578"/>
+      <use xlink:href="#GillSans-20" x="484.619141"/>
+      <use xlink:href="#GillSans-28" x="512.402344"/>
+      <use xlink:href="#GillSans-69" x="544.726562"/>
+      <use xlink:href="#GillSans-6e" x="566.650391"/>
+      <use xlink:href="#GillSans-20" x="616.650391"/>
+      <use xlink:href="#GillSans-6c" x="644.433594"/>
+      <use xlink:href="#GillSans-61" x="666.357422"/>
+      <use xlink:href="#GillSans-72" x="709.033203"/>
+      <use xlink:href="#GillSans-67" x="748.632812"/>
+      <use xlink:href="#GillSans-65" x="791.308594"/>
+      <use xlink:href="#GillSans-73" x="839.208984"/>
+      <use xlink:href="#GillSans-74" x="877.685547"/>
+      <use xlink:href="#GillSans-20" x="910.986328"/>
+      <use xlink:href="#GillSans-63" x="938.769531"/>
+      <use xlink:href="#GillSans-6c" x="982.568359"/>
+      <use xlink:href="#GillSans-75" x="1004.492188"/>
+      <use xlink:href="#GillSans-73" x="1054.492188"/>
+      <use xlink:href="#GillSans-74" x="1092.96875"/>
+      <use xlink:href="#GillSans-65" x="1126.269531"/>
+      <use xlink:href="#GillSans-72" x="1174.169922"/>
+      <use xlink:href="#GillSans-29" x="1213.769531"/>
      </g>
     </g>
    </g>
    <g id="line2d_43">
     <path d="M 991.526667 86.900661 
 L 1359.002564 86.900661 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_44">
     <path d="M 991.526667 86.900661 
 L 1359.002564 86.900661 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="line2d_45">
     <path d="M 991.526667 86.900661 
 L 1359.002564 86.900661 
-" clip-path="url(#pcdd49d9b96)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
+" clip-path="url(#p2505e6d973)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4b5868; stroke-width: 2"/>
    </g>
    <g id="patch_22">
     <path d="M 991.526667 353.428125 
@@ -21146,70 +21238,103 @@ L 1349.053797 353.428125
 L 1349.053797 37.208125 
 " style="fill: none; stroke: #000000; stroke-width: 2.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_42">
-    <!-- Avg: 87.7 chains -->
-    <g style="fill: #4b5868" transform="translate(1186.541465 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-38" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-37" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
+   <g id="text_48">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(1227.169548 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
     </g>
    </g>
-   <g id="text_43">
-    <!-- Avg: 87.7 chains -->
-    <g style="fill: #4b5868" transform="translate(1186.541465 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-38" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-37" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
+   <g id="text_49">
+    <!--  87.7 ± 0.4 units -->
+    <g style="fill: #4b5868" transform="translate(1178.415848 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-38" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-37" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-34" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
     </g>
    </g>
-   <g id="text_44">
-    <!-- Avg: 87.7 chains -->
-    <g style="fill: #4b5868" transform="translate(1186.541465 252.81267) scale(0.2 -0.2)">
-     <use xlink:href="#GillSans-41"/>
-     <use xlink:href="#GillSans-76" x="66.699219"/>
-     <use xlink:href="#GillSans-67" x="110.498047"/>
-     <use xlink:href="#GillSans-3a" x="153.173828"/>
-     <use xlink:href="#GillSans-20" x="175.097656"/>
-     <use xlink:href="#GillSans-38" x="202.880859"/>
-     <use xlink:href="#GillSans-37" x="252.880859"/>
-     <use xlink:href="#GillSans-2e" x="302.880859"/>
-     <use xlink:href="#GillSans-37" x="324.804688"/>
-     <use xlink:href="#GillSans-20" x="374.804688"/>
-     <use xlink:href="#GillSans-63" x="402.587891"/>
-     <use xlink:href="#GillSans-68" x="446.386719"/>
-     <use xlink:href="#GillSans-61" x="496.386719"/>
-     <use xlink:href="#GillSans-69" x="539.0625"/>
-     <use xlink:href="#GillSans-6e" x="560.986328"/>
-     <use xlink:href="#GillSans-73" x="610.986328"/>
+   <g id="text_50">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(1227.169548 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
     </g>
    </g>
-   <g id="text_45">
+   <g id="text_51">
+    <!--  87.7 ± 0.4 units -->
+    <g style="fill: #4b5868" transform="translate(1178.415848 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-38" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-37" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-34" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_52">
+    <!-- Mean: -->
+    <g style="fill: #4b5868" transform="translate(1227.169548 224.065398) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-4d"/>
+     <use xlink:href="#GillSans-65" x="78.076172"/>
+     <use xlink:href="#GillSans-61" x="125.976562"/>
+     <use xlink:href="#GillSans-6e" x="168.652344"/>
+     <use xlink:href="#GillSans-3a" x="218.652344"/>
+    </g>
+   </g>
+   <g id="text_53">
+    <!--  87.7 ± 0.4 units -->
+    <g style="fill: #4b5868" transform="translate(1178.415848 252.81267) scale(0.2 -0.2)">
+     <use xlink:href="#GillSans-20"/>
+     <use xlink:href="#GillSans-38" x="27.783203"/>
+     <use xlink:href="#GillSans-37" x="77.783203"/>
+     <use xlink:href="#GillSans-2e" x="127.783203"/>
+     <use xlink:href="#GillSans-37" x="149.707031"/>
+     <use xlink:href="#GillSans-20" x="199.707031"/>
+     <use xlink:href="#GillSans-b1" x="227.490234"/>
+     <use xlink:href="#GillSans-20" x="285.888672"/>
+     <use xlink:href="#GillSans-30" x="313.671875"/>
+     <use xlink:href="#GillSans-2e" x="363.671875"/>
+     <use xlink:href="#GillSans-34" x="385.595703"/>
+     <use xlink:href="#GillSans-20" x="435.595703"/>
+     <use xlink:href="#GillSans-75" x="463.378906"/>
+     <use xlink:href="#GillSans-6e" x="513.378906"/>
+     <use xlink:href="#GillSans-69" x="563.378906"/>
+     <use xlink:href="#GillSans-74" x="585.302734"/>
+     <use xlink:href="#GillSans-73" x="618.603516"/>
+    </g>
+   </g>
+   <g id="text_54">
     <!-- Alkbh5/$\alpha$KG/m$6$A -->
     <g transform="translate(1087.130232 22.208125) scale(0.22 -0.22)">
      <defs>
@@ -21263,13 +21388,13 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p3b99ef76ca">
+  <clipPath id="pf3e02f1d54">
    <rect x="77.26" y="37.208125" width="357.52713" height="316.22"/>
   </clipPath>
-  <clipPath id="p9a8c29b123">
+  <clipPath id="p191bad69e4">
    <rect x="534.393333" y="37.208125" width="357.52713" height="316.22"/>
   </clipPath>
-  <clipPath id="pcdd49d9b96">
+  <clipPath id="p2505e6d973">
    <rect x="991.526667" y="37.208125" width="357.52713" height="316.22"/>
   </clipPath>
  </defs>
